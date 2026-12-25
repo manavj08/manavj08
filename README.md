@@ -34,8 +34,8 @@ Computer Science & Engineering undergraduate at **Pimpri Chinchwad University, P
 | [**AeroDrift**](https://github.com/manavj08/Aerodrift) | Cloud Security | Concurrent AWS VPC/EC2/RDS graph analyzer detecting internet-to-DB exposure paths in `< 1s` with AST-verified sandbox remediation and PDF incident reporting. | `Python` · `boto3` · `NetworkX` · `SQLite` |
 | [**Scoreline (JuryHub)**](https://github.com/manavj08/scoreline) | Civic / Judging | Offline-first hackathon portal using SQLite WAL (`BEGIN IMMEDIATE`), judge-generosity bias-adjusted rankings, and a hash-chained audit trail. DogFood Hackathon 2026 Merit (`Rank 22/194`). | `FastAPI` · `SQLite` · `Docker` · `Jinja2` |
 | [**ChronosMatch**](https://github.com/manavj08/chronosmatch) | Systems / HFT | Low-latency price-time priority limit order book with `O(1)` best bid/ask tracking, `mmap` binary IPC bus, async SQLite trade ledger, and web dashboard. | `Python` · `Cython` · `mmap` · `asyncio` |
-| [**FIFA Stadium AI**](https://github.com/manavj08/fifa-worldcup2) | Full-Stack AI | World Cup 2026 stadium operations platform featuring live crowd density maps, RBAC-hardened portals, and a rate-limited multilingual LLM assistant (`v2.1.0`). | `Next.js 14` · `TypeScript` · `FastAPI` · `Supabase` |
-| [**BizWise**](https://github.com/manavj08/BizWise) | Civic / Research | Trilingual (`EN`/`HI`/`MR`) rural micro-entrepreneur feasibility engine, 4 role portals, OpenStreetMap/Esri mapping, and IEEE conference paper (`SIH26091`). | `JavaScript` · `OpenStreetMap` · `LaTeX` |
+| [**FIFA Stadium AI**](https://github.com/manavj08/fifa-stadium-ai) | Full-Stack AI | World Cup 2026 stadium operations platform featuring live crowd density maps, RBAC-hardened portals, and a rate-limited multilingual LLM assistant (`v2.1.0`). | `Next.js 14` · `TypeScript` · `FastAPI` · `Supabase` |
+| [**BizWise**](https://github.com/manavj08/BizWise) | Civic / Research | Trilingual (`EN`/`HI`/`MR`) rural micro-entrepreneur feasibility engine, 4 role portals, OpenStreetMap/Esri mapping, IEEE paper (`SIH26091`), and [live demo](https://manavj08.github.io/BizWise/). | `JavaScript` · `OpenStreetMap` · `LaTeX` |
 
 ---
 
